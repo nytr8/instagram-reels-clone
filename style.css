@@ -26,6 +26,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    position: relative;
     /* position: relative; */
 
 }
@@ -209,4 +210,33 @@ main {
 
 .like {
     color: red;
+}
+
+.music {
+    background-color: black;
+    height: 40px;
+    width: 40px;
+    position: relative;
+    left: 440px;
+    top: 50px;
+    z-index: 6;
+    border-radius: 50%;
+    background: var(--glass-bg);
+    /* border: 1px solid var(--glass-border); */
+    backdrop-filter: blur(var(--blur)) saturate(120%);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(120%);
+    /* Safari */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    color: white;
+
+}
+
+.music i {
+    color: white;
+    position: absolute;
+    font-size: 20px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
 }
