@@ -1,0 +1,212 @@
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.12);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --blur: 10px;
+    /* change to taste */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* position: relative; */
+
+}
+
+.reels {
+    /* background-color: pink; */
+    height: 100vh;
+    width: 500px;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+}
+
+.reels::-webkit-scrollbar {
+    display: none;
+    /* Hide the scrollbar completely */
+}
+
+.container {
+    min-height: calc(100vh - 20px);
+    width: 100%;
+    scroll-snap-align: start;
+    position: relative;
+    margin: 20px 0px;
+}
+
+
+
+.reel-video {
+
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.side-features {
+    color: white;
+    width: 80px;
+    position: absolute;
+    right: 0%;
+    bottom: 8%;
+    z-index: 2;
+}
+
+.icons-divs {
+    width: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+}
+
+.icons i {
+    font-size: 33px;
+}
+
+.icons p {
+    font-size: 15px;
+}
+
+.circles {
+    display: flex;
+    flex-direction: column;
+    font-size: 10px;
+    gap: 4px;
+}
+
+.circles i {
+    font-size: 7px;
+}
+
+.bottom-features {
+    position: absolute;
+    bottom: 3%;
+    left: 3%;
+    width: 350px;
+    z-index: 2;
+
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.profile h3 {
+    color: white;
+    font-weight: 200;
+    font-size: 15px;
+
+}
+
+.profile i {
+    font-size: 7px;
+    color: white;
+}
+
+.profile button {
+    border: none;
+    background-color: transparent;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 7px 15px;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.profile img {
+    width: 40px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+
+.about-div {
+    display: flex;
+    align-items: end;
+    margin-block: 20px;
+    font-size: 15px;
+    overflow: hidden;
+}
+
+.about-div p {
+    color: white;
+    margin-right: 5px;
+    overflow: hidden;
+    width: 290px;
+    white-space: nowrap;
+}
+
+.about-div i {
+    color: rgba(255, 255, 255, 0.619);
+    font-size: 2px;
+    padding: 1px;
+}
+
+.about-div span {
+    color: rgba(255, 255, 255, 0.619);
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+
+
+.song-div {
+    background-color: green;
+    padding: 8px;
+    border-radius: 50px;
+    color: white;
+    background: var(--glass-bg);
+    /* border: 1px solid var(--glass-border); */
+    backdrop-filter: blur(var(--blur)) saturate(120%);
+    -webkit-backdrop-filter: blur(var(--blur)) saturate(120%);
+    /* Safari */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    color: white;
+}
+
+.song-div span {
+    font-size: 15px;
+}
+
+.icons i,
+.icons p {
+    pointer-events: none;
+}
+
+.like {
+    color: red;
+}
